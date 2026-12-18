@@ -1,8 +1,8 @@
 {
-  "latest": "1.5.2",
+  "latest": "1.5.8",
   "minSupported": "1.1.0",
   "android": {
     "playUrl": "https://play.google.com/store/apps/details?id=com.walletx.app"
   },
-  "message": "New update available."
+  "message": "Create invoices in a few taps, see where your money goes and share financial reports as PDFs."
 }
