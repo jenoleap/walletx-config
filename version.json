@@ -1,8 +1,8 @@
 {
-  "latest": "1.5.8",
+  "latest": "1.5.17",
   "minSupported": "1.1.0",
   "android": {
     "playUrl": "https://play.google.com/store/apps/details?id=com.walletx.app"
   },
-  "message": "Create invoices in a few taps, see where your money goes and share financial reports as PDFs."
+  "message": "Fixes a bug that could show incoming Wise transfers as expenses. Check earlier Wise entries and edit any that were recorded incorrectly."
 }
