@@ -1,8 +1,8 @@
 {
-  "latest": "1.5.17",
+  "latest": "1.5.18",
   "minSupported": "1.1.0",
   "android": {
     "playUrl": "https://play.google.com/store/apps/details?id=com.walletx.app"
   },
-  "message": "Fixes a bug that could show incoming Wise transfers as expenses. Check earlier Wise entries and edit any that were recorded incorrectly."
+  "message": "Earn rewards and keep digital receipts with WalletX ONE at participating shops. Track separate currency accounts and review international transfers."
 }
