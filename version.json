@@ -1,8 +1,8 @@
 {
-  "latest": "1.5.18",
+  "latest": "1.5.22",
   "minSupported": "1.1.0",
   "android": {
     "playUrl": "https://play.google.com/store/apps/details?id=com.walletx.app"
   },
-  "message": "Earn rewards and keep digital receipts with WalletX ONE at participating shops. Track separate currency accounts and review international transfers."
+  "message": "Add your shop logo to receipts and preview invoices in your chosen design. Keep bank settings when you sign back in on this device, and enter what you paid for a bill in another currency."
 }
